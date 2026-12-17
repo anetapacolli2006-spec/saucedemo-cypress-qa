@@ -23,7 +23,7 @@ End-to-end (E2E) UI automation test suite built with **Cypress** and **JavaScrip
 
 ## How to Run Locally
 1. Clone the repository:
-   `git clone <your-repo-url>`
+   `git clone https://github.com/anetapacolli2006-spec/saucedemo-cypress-qa.git`
    `cd saucedemo-cypress-qa`
 2. Install dependencies:
    `npm install`
